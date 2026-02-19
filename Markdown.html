@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markdown Editor</title>
+
+  <!-- Marked.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top">
+    <h1>Markdown Editor</h1>
+    <div class="actions">
+      <button id="clearBtn" class="btn ghost">Clear</button>
+      <button id="pdfBtn" class="btn primary">Preview as PDF</button>
+    </div>
+  </header>
+
+  <main class="editor-layout">
+    <!-- Editor -->
+    <section class="panel">
+      <h2>Editor</h2>
+      <textarea id="markdownInput" placeholder="# Start writing Markdown..."></textarea>
+    </section>
+
+    <!-- Preview -->
+    <section class="panel">
+      <h2>Preview</h2>
+      <div id="preview" class="preview"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Classic Markdown Editor • HTML • CSS • JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
